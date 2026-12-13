@@ -1,0 +1,15 @@
+# Local run products and credential files
+.agent_cache/
+work/
+code/traces/
+log.txt
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+code.zip
+output.csv
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
